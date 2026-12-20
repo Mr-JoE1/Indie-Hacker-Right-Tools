@@ -124,6 +124,34 @@ Everyone is welcome to contribute to this tool library, ensuring every indie hac
 | [Cloudflare](https://www.cloudflare.com/)🌟 | Provides CDN, DDoS protection, and domain name resolution services.|
 | [Snyk](https://snyk.io/) | Focuses on security detection and remediation for open-source code and containers, helping to identify and resolve security vulnerabilities.|
 
+### 🧰 Self-recommended Tools (submitted by their makers)
+
+| Tool | Notes |
+| --- | --- |
+| [cwm (Claude Workspace Manager)](https://github.com/Mr-JoE1/cwm) | Open-source (MIT) tool that syncs Claude Code sessions, memory, skills and MCP servers across devices, peer-to-peer via Syncthing. Self-recommended by its author. |
+| [ReMynd](https://remyndai.com) | Local on-device search of what you've seen on your Mac (OCR-based), with a read-only terminal CLI. Self-recommended by its maker. |
+| [SocialEcho](https://www.socialecho.net/) | Multi-platform social media workspace for publishing, inbox and analytics, using official platform APIs. Freemium. Self-recommended by its maker. |
+| [WeChat to Markdown](https://wx2md.com/) | Chrome/Edge extension that saves WeChat and web articles locally as Markdown. Open-source repo available; freemium. Self-recommended by its author. |
+
+### 📚 Curated Awesome Lists
+
+| List | Notes |
+| --- | --- |
+| [awesome-indie](https://github.com/mezod/awesome-indie) | Resources to help independent developers make money |
+| [awesome-indiehackers](https://github.com/johackim/awesome-indiehackers) | Books, podcasts, blogs and courses for indie hackers |
+| [indie-hacker-tools-plus](https://github.com/XiaomingX/indie-hacker-tools-plus) | Curated tech stacks and tools for independent developers |
+| [awesome-indie-hacker-tools](https://github.com/iAmCorey/awesome-indie-hacker-tools) | Tools and tech stacks for indie hackers (EN/ZH) |
+| [indie-dev-toolkit](https://github.com/thedaviddias/indie-dev-toolkit) | Tools and resources for indie hackers, solo founders and bootstrapped startups |
+| [awesome-solo-founder-oss](https://github.com/princepal9120/awesome-solo-founder-oss) | Open-source stack for solo founders to build, launch and grow products |
+| [awesome-micro-saas](https://github.com/toofast1/awesome-micro-saas) | Notable tools and tech stacks for building Micro-SaaS |
+| [Best-Micro-SaaS-Tools](https://github.com/Micro-SaaS-Examples/Best-Micro-SaaS-Tools) | Real micro SaaS tools categorized by niche |
+| [awesome-bootstrapped-software](https://github.com/preetmishra/awesome-bootstrapped-software) | Lean software built by bootstrapped founders |
+| [awesome-self-funded](https://github.com/awesome-self-funded/awesome-self-funded) | Successful self-funded (bootstrapped) software companies |
+| [awesome-solo-ai](https://github.com/yerdaulet-damir/awesome-solo-ai) | AI guides, coding-agent skills and playbooks for solo builders |
+| [free-for-dev](https://github.com/ripienaar/free-for-dev) | SaaS, PaaS and IaaS offerings with free tiers for developers |
+| [Awesome-independent-tools](https://github.com/yaolifeng0629/Awesome-independent-tools) | Tools and resources for independent developers and AI-era products |
+| [awesome-saas-directories](https://github.com/theshubh77/awesome-saas-directories) | Places to launch a SaaS and get early users |
+
 ### 🤖 Artificial Intelligence and Machine Learning Tools
 
 | Tool Name | Notes |
