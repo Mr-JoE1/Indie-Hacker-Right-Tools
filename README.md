@@ -132,6 +132,7 @@ Everyone is welcome to contribute to this tool library, ensuring every indie hac
 | [ReMynd](https://remyndai.com) | Local on-device search of what you've seen on your Mac (OCR-based), with a read-only terminal CLI. Self-recommended by its maker. |
 | [SocialEcho](https://www.socialecho.net/) | Multi-platform social media workspace for publishing, inbox and analytics, using official platform APIs. Freemium. Self-recommended by its maker. |
 | [WeChat to Markdown](https://wx2md.com/) | Chrome/Edge extension that saves WeChat and web articles locally as Markdown. Open-source repo available; freemium. Self-recommended by its author. |
+| [Etsy Fee Calculator](https://etsy-fee-calculator-six.vercel.app/) | Free, no-sign-up calculator for indie sellers on Etsy: listing, transaction, payment processing and Offsite Ads fees per sale, with profit, margin and break-even price. Self-recommended by its maker. |
 
 ### 📚 Curated Awesome Lists
 
